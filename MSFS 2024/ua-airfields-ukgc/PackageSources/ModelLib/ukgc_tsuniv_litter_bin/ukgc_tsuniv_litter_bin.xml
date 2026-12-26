@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{115c2073-7c5a-5a81-a8db-a28a753b3f25}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukgc_tsuniv_litter_bin_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

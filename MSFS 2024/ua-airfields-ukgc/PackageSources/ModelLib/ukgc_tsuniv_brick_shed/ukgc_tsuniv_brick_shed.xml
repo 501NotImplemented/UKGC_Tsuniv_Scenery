@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{bbd25219-0a9a-5f35-a10e-0130e6170777}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukgc_tsuniv_brick_shed_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

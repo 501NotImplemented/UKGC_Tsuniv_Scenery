@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{4de8575e-7e43-5031-bd40-9875e129e0a0}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukgc_tsuniv_barracks_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

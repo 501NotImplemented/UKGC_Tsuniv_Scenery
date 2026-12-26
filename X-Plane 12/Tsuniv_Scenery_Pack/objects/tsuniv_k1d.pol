@@ -1,0 +1,10 @@
+A
+850
+DRAPED_POLYGON
+
+# Soviet perforated steel airfield planking (K-1D-like), olive paint, Tsuniv
+TEXTURE tsuniv_k1d.png
+TEXTURE_NORMAL 1.0 tsuniv_k1d_NML.png
+SCALE 3.0 3.0
+LAYER_GROUP runways +2
+SURFACE concrete

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{c675cf6f-0e12-5591-a898-1924ba4aa645}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukgc_tsuniv_statue_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

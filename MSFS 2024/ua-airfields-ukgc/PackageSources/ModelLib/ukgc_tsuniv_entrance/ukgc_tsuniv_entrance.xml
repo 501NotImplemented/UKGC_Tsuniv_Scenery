@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{6dccc8da-814b-5513-a877-78e28804ed82}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukgc_tsuniv_entrance_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

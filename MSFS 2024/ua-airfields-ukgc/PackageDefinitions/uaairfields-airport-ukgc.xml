@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage Version="1.0.0">
+	<ItemSettings>
+		<ContentType>SCENERY</ContentType>
+		<Title>UKGC Tsuniv (UA Airfields)</Title>
+		<Manufacturer/>
+		<Creator>uaairfields</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<PackageOrderHint>CUSTOM_SCENERY_PATCH</PackageOrderHint>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type Version="0">ContentInfo</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\uaairfields-airport-ukgc\ContentInfo</AssetDir>
+			<OutputDir>ContentInfo\uaairfields-airport-ukgc</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="Scene">
+			<Type Version="0">BGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\Scenery\ua-airfields-ukgc\Scene\</AssetDir>
+			<OutputDir>Scenery\ua-airfields-ukgc\Scene\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="ModelLib">
+			<Type Version="0">ModelLib</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\ModelLib\</AssetDir>
+			<OutputDir>Scenery\ua-airfields-ukgc\ModelLib\</OutputDir>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>
+
