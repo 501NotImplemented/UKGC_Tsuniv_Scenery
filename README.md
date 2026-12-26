@@ -29,9 +29,10 @@ Taken in X-Plane 12. The satellite ground imagery and the surrounding forests co
 | | |
 |---|---|
 | ![Apron, hangars and tracks from the air](docs/msfs_overview.jpg) | ![Worn track from the apron across the field to runway 10/28](docs/msfs_track.jpg) |
+| ![Hangars with paved access and grass islands](docs/msfs_hangars.jpg) | ![Steel K-1D plates in the grass on the north side of the apron](docs/msfs_pads.jpg) |
 | ![Apron from its north-western end](docs/msfs_ramp.jpg) | ![Two An-2 aircraft on the grass by the apron](docs/msfs_an2.jpg) |
 | ![Control tower with red and white squares](docs/msfs_tower.jpg) | ![Club buildings, mast and booth among the trees](docs/msfs_club.jpg) |
-| ![Cottages and parked cars](docs/msfs_cars.jpg) | ![Metal hangar with its lamp on at night](docs/msfs_night.jpg) |
+| ![Cottages and parked cars](docs/msfs_cars.jpg) | ![Striped hangar with its lamps on at night](docs/msfs_night.jpg) |
 
 Some aircraft in the MSFS pictures are parked there by the simulator and are not part of the package.
 
@@ -66,6 +67,7 @@ The MSFS version is generated from the X-Plane one, so the layout is the same. S
 | Lights of the objects | MSFS lights at the same points, on at night |
 | Layout drawn over Esri World Imagery | The whole layout is moved 7.7 m west and 3.9 m south to match the MSFS aerial imagery |
 | Soil paths; the worn track to the runways is only in the satellite imagery | Dirt strips with soft edges |
+| Asphalt up to the hangars is only in the satellite imagery | Asphalt with grass islands, traced from the MSFS aerial imagery |
 | No taxi network | Taxi routes for AI and ATC between both runways and the four stands |
 
 Not carried over: the worn lawn patches and the road line.
