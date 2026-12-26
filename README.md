@@ -10,6 +10,18 @@ Tsuniv (Цунів) aeroclub airfield, Lviv Region, Ukraine, for **X-Plane 12** 
 
 Do not use this scenery for real-world navigation.
 
+## Screenshots
+
+![Apron with parked aircraft and hangars on a summer evening](docs/apron.jpg)
+
+| | |
+|---|---|
+| ![Control tower with red and white squares](docs/tower.jpg) | ![An-2 aircraft opposite the striped hangar](docs/an2.jpg) |
+| ![Apron at eye level, the big hangar on the right](docs/hangars.jpg) | ![Tower and airfield from the north-west](docs/overview.jpg) |
+| ![Airfield among forest and fields from the air](docs/aerial.jpg) | ![Tower with the lit cab at dusk](docs/dusk.jpg) |
+
+Taken in X-Plane 12. The satellite ground imagery and the surrounding forests come from other add-ons and are not part of this scenery; the Cessna 172 N172SP is the aircraft flown, not a part of the scenery either.
+
 ## Install
 
 Download the file for your simulator from the [latest release](https://github.com/501NotImplemented/UKGC_Tsuniv_Scenery/releases/latest).
