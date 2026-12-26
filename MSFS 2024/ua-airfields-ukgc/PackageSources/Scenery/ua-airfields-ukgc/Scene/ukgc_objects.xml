@@ -21,13 +21,22 @@
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{92B11C34-7147-5257-AC08-795FEF1FCFE6}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Vertex lat="49.8203728916" lon="23.6876417858"/>
+		<Vertex lat="49.8203475603" lon="23.6877097933"/>
+		<Vertex lat="49.8202510919" lon="23.6876234726"/>
+		<Vertex lat="49.8202764232" lon="23.6875554651"/>
+	</Polygon>
+	<Polygon displayName="ukgc clearing 1" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4DCB720A-CC7E-5A3A-816B-C1FD04C3A278}"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8213522229" lon="23.6871517432"/>
 		<Vertex lat="49.8213231865" lon="23.6872237725"/>
 		<Vertex lat="49.8212750352" lon="23.6871771400"/>
 		<Vertex lat="49.8213040717" lon="23.6871051106"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 1" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4DCB720A-CC7E-5A3A-816B-C1FD04C3A278}"/>
+	<Polygon displayName="ukgc clearing 2" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DD958772-0AED-577D-BFAA-7438B6DF27AB}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8205997691" lon="23.6865284198"/>
@@ -35,8 +44,8 @@
 		<Vertex lat="49.8207550227" lon="23.6864140654"/>
 		<Vertex lat="49.8206761403" lon="23.6866044409"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 2" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DD958772-0AED-577D-BFAA-7438B6DF27AB}"/>
+	<Polygon displayName="ukgc clearing 3" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E37AAD73-941F-5E6D-AE30-F096FA599FC6}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8209738345" lon="23.6859623778"/>
@@ -44,8 +53,8 @@
 		<Vertex lat="49.8207705399" lon="23.6860728115"/>
 		<Vertex lat="49.8208651932" lon="23.6858510022"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 3" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E37AAD73-941F-5E6D-AE30-F096FA599FC6}"/>
+	<Polygon displayName="ukgc clearing 4" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{37D739A6-5C51-5E1D-ACAD-9139FC162638}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8206624061" lon="23.6859040158"/>
@@ -53,8 +62,8 @@
 		<Vertex lat="49.8200993500" lon="23.6858298908"/>
 		<Vertex lat="49.8203179800" lon="23.6854400194"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 4" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{37D739A6-5C51-5E1D-ACAD-9139FC162638}"/>
+	<Polygon displayName="ukgc clearing 5" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CBDA5AD7-9292-535B-80C6-B16A2DDBDEBB}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8219052440" lon="23.6858531758"/>
@@ -62,8 +71,8 @@
 		<Vertex lat="49.8219358340" lon="23.6860683162"/>
 		<Vertex lat="49.8218571096" lon="23.6860104205"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 5" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CBDA5AD7-9292-535B-80C6-B16A2DDBDEBB}"/>
+	<Polygon displayName="ukgc clearing 6" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8542D0C6-AF69-586C-868E-E05C776C189C}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8211389420" lon="23.6884351990"/>
@@ -71,8 +80,8 @@
 		<Vertex lat="49.8207630484" lon="23.6886192179"/>
 		<Vertex lat="49.8209287290" lon="23.6882236689"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 6" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8542D0C6-AF69-586C-868E-E05C776C189C}"/>
+	<Polygon displayName="ukgc clearing 7" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{61BBBFC4-65A4-5B91-993F-E8C054C9E7AC}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8209109661" lon="23.6887692165"/>
@@ -80,8 +89,8 @@
 		<Vertex lat="49.8207537939" lon="23.6888381695"/>
 		<Vertex lat="49.8208156883" lon="23.6886797746"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 7" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{61BBBFC4-65A4-5B91-993F-E8C054C9E7AC}"/>
+	<Polygon displayName="ukgc clearing 8" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7F36A50A-26C9-54C6-865E-8BF63F1BD647}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8208492156" lon="23.6889802470"/>
@@ -89,8 +98,8 @@
 		<Vertex lat="49.8206391104" lon="23.6890276870"/>
 		<Vertex lat="49.8207109300" lon="23.6888476920"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 8" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7F36A50A-26C9-54C6-865E-8BF63F1BD647}"/>
+	<Polygon displayName="ukgc clearing 9" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CBB71B23-BBC4-5A98-9985-F8D39592ABEA}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8210783644" lon="23.6893786654"/>
@@ -98,8 +107,8 @@
 		<Vertex lat="49.8208324476" lon="23.6894618406"/>
 		<Vertex lat="49.8209262461" lon="23.6892304960"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 9" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CBB71B23-BBC4-5A98-9985-F8D39592ABEA}"/>
+	<Polygon displayName="ukgc clearing 10" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F4AE327A-FE78-560B-B96F-77F95B427690}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8210844143" lon="23.6882454372"/>
@@ -107,8 +116,8 @@
 		<Vertex lat="49.8211287157" lon="23.6884902768"/>
 		<Vertex lat="49.8210258676" lon="23.6883906782"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 10" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F4AE327A-FE78-560B-B96F-77F95B427690}"/>
+	<Polygon displayName="ukgc clearing 11" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7CE99725-67FD-51AF-B95A-8303401212AC}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8212482215" lon="23.6880563404"/>
@@ -116,8 +125,8 @@
 		<Vertex lat="49.8212424325" lon="23.6875101516"/>
 		<Vertex lat="49.8214039990" lon="23.6876644358"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 11" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7CE99725-67FD-51AF-B95A-8303401212AC}"/>
+	<Polygon displayName="ukgc clearing 12" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A1F67D1F-B5E6-595E-B25C-1B7A1AB1080F}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8195919728" lon="23.6861040718"/>
@@ -125,8 +134,26 @@
 		<Vertex lat="49.8194549112" lon="23.6864583002"/>
 		<Vertex lat="49.8195460407" lon="23.6860776557"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 12" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A1F67D1F-B5E6-595E-B25C-1B7A1AB1080F}"/>
+	<Polygon displayName="ukgc clearing 13" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{50F6547F-F049-5DE6-BE80-9FACDD07BACE}"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Vertex lat="49.8205613936" lon="23.6868607121"/>
+		<Vertex lat="49.8205323095" lon="23.6869328583"/>
+		<Vertex lat="49.8205074777" lon="23.6869088101"/>
+		<Vertex lat="49.8205365618" lon="23.6868366639"/>
+	</Polygon>
+	<Polygon displayName="ukgc clearing 14" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2410A53B-F282-59CE-B65D-54EA8C602C8D}"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Vertex lat="49.8210239285" lon="23.6862068731"/>
+		<Vertex lat="49.8210239285" lon="23.6862919456"/>
+		<Vertex lat="49.8209946480" lon="23.6862919456"/>
+		<Vertex lat="49.8209946480" lon="23.6862068731"/>
+	</Polygon>
+	<Polygon displayName="ukgc clearing 15" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B3E35F2A-1992-5B83-9115-28B27A83FE52}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8218663782" lon="23.6887400798"/>
@@ -134,8 +161,8 @@
 		<Vertex lat="49.8218275013" lon="23.6886047713"/>
 		<Vertex lat="49.8218945729" lon="23.6886782472"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 13" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{50F6547F-F049-5DE6-BE80-9FACDD07BACE}"/>
+	<Polygon displayName="ukgc clearing 16" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D1483495-9CD8-5C68-94EB-0C33DC462296}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8218282943" lon="23.6888288660"/>
@@ -143,8 +170,8 @@
 		<Vertex lat="49.8217883407" lon="23.6886943131"/>
 		<Vertex lat="49.8218559934" lon="23.6887664977"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 14" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2410A53B-F282-59CE-B65D-54EA8C602C8D}"/>
+	<Polygon displayName="ukgc clearing 17" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D993E568-B517-5E6D-8D36-0F6534FD959F}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8218477311" lon="23.6887866958"/>
@@ -152,8 +179,8 @@
 		<Vertex lat="49.8218099031" lon="23.6886506748"/>
 		<Vertex lat="49.8218764018" lon="23.6887253914"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 15" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B3E35F2A-1992-5B83-9115-28B27A83FE52}"/>
+	<Polygon displayName="ukgc clearing 18" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CDA002FF-E31E-5E26-8457-CD0DC5417C1C}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8213861149" lon="23.6894427959"/>
@@ -161,8 +188,8 @@
 		<Vertex lat="49.8211560600" lon="23.6895089476"/>
 		<Vertex lat="49.8212398355" lon="23.6893011302"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 16" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D1483495-9CD8-5C68-94EB-0C33DC462296}"/>
+	<Polygon displayName="ukgc clearing 19" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B44AF617-F497-50CC-AEBC-6412B31CF4C0}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8212862804" lon="23.6887877110"/>
@@ -170,8 +197,8 @@
 		<Vertex lat="49.8215096681" lon="23.6886739765"/>
 		<Vertex lat="49.8213979793" lon="23.6889130667"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 17" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D993E568-B517-5E6D-8D36-0F6534FD959F}"/>
+	<Polygon displayName="ukgc clearing 20" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A7B0E87D-5DA2-57EE-9ACB-B53735D34923}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8213836064" lon="23.6885190115"/>
@@ -179,8 +206,8 @@
 		<Vertex lat="49.8216063092" lon="23.6884020948"/>
 		<Vertex lat="49.8214960449" lon="23.6886427687"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 18" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CDA002FF-E31E-5E26-8457-CD0DC5417C1C}"/>
+	<Polygon displayName="ukgc clearing 21" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E5310AEE-94A7-5ADB-89D4-36BCC6A504E2}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8226613696" lon="23.6868461358"/>
@@ -188,8 +215,8 @@
 		<Vertex lat="49.8225446685" lon="23.6868873209"/>
 		<Vertex lat="49.8225893770" lon="23.6867764120"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 19" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B44AF617-F497-50CC-AEBC-6412B31CF4C0}"/>
+	<Polygon displayName="ukgc clearing 22" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{357870A6-062D-53AE-AF2F-24B144D02694}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8212763969" lon="23.6859106002"/>
@@ -197,8 +224,8 @@
 		<Vertex lat="49.8216030652" lon="23.6863312905"/>
 		<Vertex lat="49.8212277077" lon="23.6861393513"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 20" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A7B0E87D-5DA2-57EE-9ACB-B53735D34923}"/>
+	<Polygon displayName="ukgc clearing 23" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1DC2B881-3208-57E7-89C0-C63AB7FCA51E}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8204814342" lon="23.6848576937"/>
@@ -206,8 +233,8 @@
 		<Vertex lat="49.8202510660" lon="23.6850217942"/>
 		<Vertex lat="49.8203754741" lon="23.6847437841"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 21" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E5310AEE-94A7-5ADB-89D4-36BCC6A504E2}"/>
+	<Polygon displayName="ukgc clearing 24" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DA170B5A-E75A-5AD3-8CDB-9B6B1D204A1E}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8204471710" lon="23.6869756302"/>
@@ -215,8 +242,8 @@
 		<Vertex lat="49.8203066317" lon="23.6870562399"/>
 		<Vertex lat="49.8203694647" lon="23.6869003762"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 22" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{357870A6-062D-53AE-AF2F-24B144D02694}"/>
+	<Polygon displayName="ukgc clearing 25" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B6508C75-CB72-5502-854D-7373F7BD6A90}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8203708760" lon="23.6871644612"/>
@@ -224,8 +251,8 @@
 		<Vertex lat="49.8202303367" lon="23.6872450708"/>
 		<Vertex lat="49.8202931697" lon="23.6870892073"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 23" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1DC2B881-3208-57E7-89C0-C63AB7FCA51E}"/>
+	<Polygon displayName="ukgc clearing 26" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1F13BD98-CE64-5C56-B730-83C279580711}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8202964890" lon="23.6873428003"/>
@@ -233,8 +260,8 @@
 		<Vertex lat="49.8201559497" lon="23.6874234097"/>
 		<Vertex lat="49.8202187827" lon="23.6872675465"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 24" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DA170B5A-E75A-5AD3-8CDB-9B6B1D204A1E}"/>
+	<Polygon displayName="ukgc clearing 27" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3661C424-2D73-587B-B336-616DBB3E180A}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8208434236" lon="23.6864978702"/>
@@ -242,8 +269,8 @@
 		<Vertex lat="49.8207460402" lon="23.6865200439"/>
 		<Vertex lat="49.8207798130" lon="23.6864362664"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 25" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B6508C75-CB72-5502-854D-7373F7BD6A90}"/>
+	<Polygon displayName="ukgc clearing 28" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{293CCA5D-A0BD-59FB-B746-F1114978154C}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8215915217" lon="23.6863523784"/>
@@ -251,8 +278,8 @@
 		<Vertex lat="49.8216347563" lon="23.6864445699"/>
 		<Vertex lat="49.8215780688" lon="23.6864155826"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 26" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1F13BD98-CE64-5C56-B730-83C279580711}"/>
+	<Polygon displayName="ukgc clearing 29" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1964B440-9023-58AB-A47D-866C7496CD79}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8215007294" lon="23.6862744581"/>
@@ -260,8 +287,8 @@
 		<Vertex lat="49.8215869346" lon="23.6863689759"/>
 		<Vertex lat="49.8214910478" lon="23.6863199440"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 27" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3661C424-2D73-587B-B336-616DBB3E180A}"/>
+	<Polygon displayName="ukgc clearing 30" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A0F2B140-D5EC-5084-9CFB-3043A9189621}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8208303789" lon="23.6868493725"/>
@@ -269,8 +296,17 @@
 		<Vertex lat="49.8207685751" lon="23.6869451655"/>
 		<Vertex lat="49.8207685751" lon="23.6868493725"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 28" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{293CCA5D-A0BD-59FB-B746-F1114978154C}"/>
+	<Polygon displayName="ukgc clearing 31" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D1B88C87-DE28-5AEF-A995-BF60FC4D638B}"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Vertex lat="49.8216033476" lon="23.6879362699"/>
+		<Vertex lat="49.8216753686" lon="23.6877477602"/>
+		<Vertex lat="49.8217681172" lon="23.6878328910"/>
+		<Vertex lat="49.8216960961" lon="23.6880214007"/>
+	</Polygon>
+	<Polygon displayName="ukgc clearing 32" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1D64DDCE-1644-5263-BA0E-70E8AC082703}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8209175705" lon="23.6873193114"/>
@@ -278,8 +314,8 @@
 		<Vertex lat="49.8208349275" lon="23.6871924006"/>
 		<Vertex lat="49.8209317997" lon="23.6872825980"/>
 	</Polygon>
-	<Polygon displayName="ukgc clearing 29" altitude="293.980">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1964B440-9023-58AB-A47D-866C7496CD79}"/>
+	<Polygon displayName="ukgc clearing 33" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{254465FB-9737-582A-AEA7-9ABD87BF181F}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Vertex lat="49.8213189897" lon="23.6870116955"/>
@@ -287,7 +323,700 @@
 		<Vertex lat="49.8212002743" lon="23.6871767145"/>
 		<Vertex lat="49.8212002743" lon="23.6870116955"/>
 	</Polygon>
+	<Polygon displayName="ukgc clearing 34" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5360C3CD-6285-5411-B005-4D6789FB0721}"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Vertex lat="49.8212946422" lon="23.6882128466"/>
+		<Vertex lat="49.8212218519" lon="23.6883740219"/>
+		<Vertex lat="49.8211392273" lon="23.6882843762"/>
+		<Vertex lat="49.8212120176" lon="23.6881232009"/>
+	</Polygon>
+	<Polygon displayName="ukgc clearing 35" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3B62B56B-BD77-5F1D-8F6C-BDFE8A6CD484}"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Vertex lat="49.8213651353" lon="23.6880519305"/>
+		<Vertex lat="49.8212921905" lon="23.6882134483"/>
+		<Vertex lat="49.8212076694" lon="23.6881217449"/>
+		<Vertex lat="49.8212806143" lon="23.6879602271"/>
+	</Polygon>
+	<Polygon displayName="ukgc clearing 36" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E2D227B4-9338-5149-9348-B8E6E130B94C}"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Vertex lat="49.8214363639" lon="23.6878762340"/>
+		<Vertex lat="49.8213698487" lon="23.6880437981"/>
+		<Vertex lat="49.8212839493" lon="23.6879618803"/>
+		<Vertex lat="49.8213504645" lon="23.6877943162"/>
+	</Polygon>
+	<Polygon displayName="ukgc clearing 37" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4079A91B-BAD2-5966-B861-178E85EA6D9C}"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Vertex lat="49.8211220448" lon="23.6888395358"/>
+		<Vertex lat="49.8210152649" lon="23.6887323964"/>
+		<Vertex lat="49.8210717208" lon="23.6885972222"/>
+		<Vertex lat="49.8211785008" lon="23.6887043616"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 1_0" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{88ECF75E-70BB-502D-9E24-91DB17B72FB1}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="70"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+		<Vertex lat="49.8307207030" lon="23.6788257230"/>
+		<Vertex lat="49.8251239800" lon="23.7017333300"/>
+		<Vertex lat="49.8252503430" lon="23.7019259750"/>
+		<Vertex lat="49.8309190700" lon="23.6790383960"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_0" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FB4E6E34-CFC3-5112-8AAD-97F84D6A02A1}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="70"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+		<Vertex lat="49.8253786140" lon="23.6780141340"/>
+		<Vertex lat="49.8253695540" lon="23.6784575990"/>
+		<Vertex lat="49.8251177810" lon="23.6791576070"/>
+		<Vertex lat="49.8248044940" lon="23.6800617040"/>
+		<Vertex lat="49.8246914820" lon="23.6805671590"/>
+		<Vertex lat="49.8248931870" lon="23.6806196120"/>
+		<Vertex lat="49.8251120580" lon="23.6802724690"/>
+		<Vertex lat="49.8255283440" lon="23.6789334900"/>
+		<Vertex lat="49.8256322960" lon="23.6780818460"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_1" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4DCE4C2A-288B-5821-AC6D-158845C04D92}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8213817040" lon="23.6871433199"/>
+		<Vertex lat="49.8214011530" lon="23.6871259155"/>
+		<Vertex lat="49.8214011530" lon="23.6870911065"/>
+		<Vertex lat="49.8213817040" lon="23.6870737021"/>
+		<Vertex lat="49.8213622550" lon="23.6870911065"/>
+		<Vertex lat="49.8213622550" lon="23.6871259155"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_2" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3261BC46-E4C0-55AF-9C7E-A3945B66F61F}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8216234650" lon="23.6865148391"/>
+		<Vertex lat="49.8216429140" lon="23.6864974346"/>
+		<Vertex lat="49.8216429140" lon="23.6864626254"/>
+		<Vertex lat="49.8216234650" lon="23.6864452209"/>
+		<Vertex lat="49.8216040160" lon="23.6864626254"/>
+		<Vertex lat="49.8216040160" lon="23.6864974346"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_3" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{AB2F100E-1E5E-5FA8-BC2E-ECA085D83552}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8219181540" lon="23.6863241013"/>
+		<Vertex lat="49.8219376030" lon="23.6863066967"/>
+		<Vertex lat="49.8219376030" lon="23.6862718873"/>
+		<Vertex lat="49.8219181540" lon="23.6862544827"/>
+		<Vertex lat="49.8218987050" lon="23.6862718873"/>
+		<Vertex lat="49.8218987050" lon="23.6863066967"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_4" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6F405090-1D5C-5345-8EDD-EABAC35C931F}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8213988710" lon="23.6871185240"/>
+		<Vertex lat="49.8214183200" lon="23.6871011195"/>
+		<Vertex lat="49.8214183200" lon="23.6870663105"/>
+		<Vertex lat="49.8213988710" lon="23.6870489060"/>
+		<Vertex lat="49.8213794220" lon="23.6870663105"/>
+		<Vertex lat="49.8213794220" lon="23.6871011195"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_5" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2E999B61-6E7A-507A-AF3C-456FD30C1168}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8213936260" lon="23.6871242460"/>
+		<Vertex lat="49.8214130750" lon="23.6871068415"/>
+		<Vertex lat="49.8214130750" lon="23.6870720325"/>
+		<Vertex lat="49.8213936260" lon="23.6870546280"/>
+		<Vertex lat="49.8213741770" lon="23.6870720325"/>
+		<Vertex lat="49.8213741770" lon="23.6871068415"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_6" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{87AE0852-EF5B-58C0-BBF6-613DA6E1A0EE}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8213874270" lon="23.6870880060"/>
+		<Vertex lat="49.8214068760" lon="23.6870706015"/>
+		<Vertex lat="49.8214068760" lon="23.6870357925"/>
+		<Vertex lat="49.8213874270" lon="23.6870183880"/>
+		<Vertex lat="49.8213679780" lon="23.6870357925"/>
+		<Vertex lat="49.8213679780" lon="23.6870706015"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_7" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{07DDFF80-7915-5EDA-9982-EBB88BBC661F}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8218766690" lon="23.6861991683"/>
+		<Vertex lat="49.8218961180" lon="23.6861817637"/>
+		<Vertex lat="49.8218961180" lon="23.6861469543"/>
+		<Vertex lat="49.8218766690" lon="23.6861295497"/>
+		<Vertex lat="49.8218572200" lon="23.6861469543"/>
+		<Vertex lat="49.8218572200" lon="23.6861817637"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_8" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C9518399-B97E-5898-BF07-F35861131D70}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8218418590" lon="23.6862268253"/>
+		<Vertex lat="49.8218613080" lon="23.6862094206"/>
+		<Vertex lat="49.8218613080" lon="23.6861746114"/>
+		<Vertex lat="49.8218418590" lon="23.6861572067"/>
+		<Vertex lat="49.8218224100" lon="23.6861746114"/>
+		<Vertex lat="49.8218224100" lon="23.6862094206"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_9" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3200D749-361E-58B3-81BF-C5455B465E60}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8217092970" lon="23.6861839092"/>
+		<Vertex lat="49.8217287460" lon="23.6861665046"/>
+		<Vertex lat="49.8217287460" lon="23.6861316954"/>
+		<Vertex lat="49.8217092970" lon="23.6861142908"/>
+		<Vertex lat="49.8216898480" lon="23.6861316954"/>
+		<Vertex lat="49.8216898480" lon="23.6861665046"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_10" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{69F94009-4439-5C14-A2F5-7E71EA2ED646}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8216668570" lon="23.6862296862"/>
+		<Vertex lat="49.8216863060" lon="23.6862122816"/>
+		<Vertex lat="49.8216863060" lon="23.6861774724"/>
+		<Vertex lat="49.8216668570" lon="23.6861600678"/>
+		<Vertex lat="49.8216474080" lon="23.6861774724"/>
+		<Vertex lat="49.8216474080" lon="23.6862122816"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_11" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{91A04A53-FE6C-57BA-A61C-CC4B73680D93}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8216506450" lon="23.6862611581"/>
+		<Vertex lat="49.8216700940" lon="23.6862437536"/>
+		<Vertex lat="49.8216700940" lon="23.6862089444"/>
+		<Vertex lat="49.8216506450" lon="23.6861915399"/>
+		<Vertex lat="49.8216311960" lon="23.6862089444"/>
+		<Vertex lat="49.8216311960" lon="23.6862437536"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_12" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E0EF0039-9A5A-5D6B-9947-AF2398FB321F}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8216592280" lon="23.6864051651"/>
+		<Vertex lat="49.8216786770" lon="23.6863877606"/>
+		<Vertex lat="49.8216786770" lon="23.6863529514"/>
+		<Vertex lat="49.8216592280" lon="23.6863355469"/>
+		<Vertex lat="49.8216397790" lon="23.6863529514"/>
+		<Vertex lat="49.8216397790" lon="23.6863877606"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_13" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{46B72046-3F80-595D-9E6A-C5C2FE8559D3}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8216668570" lon="23.6865453572"/>
+		<Vertex lat="49.8216863060" lon="23.6865279526"/>
+		<Vertex lat="49.8216863060" lon="23.6864931434"/>
+		<Vertex lat="49.8216668570" lon="23.6864757388"/>
+		<Vertex lat="49.8216474080" lon="23.6864931434"/>
+		<Vertex lat="49.8216474080" lon="23.6865279526"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_14" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B984B8F4-B51E-5D93-8BCE-073302E09495}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8216940380" lon="23.6866626612"/>
+		<Vertex lat="49.8217134870" lon="23.6866452566"/>
+		<Vertex lat="49.8217134870" lon="23.6866104474"/>
+		<Vertex lat="49.8216940380" lon="23.6865930428"/>
+		<Vertex lat="49.8216745890" lon="23.6866104474"/>
+		<Vertex lat="49.8216745890" lon="23.6866452566"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_15" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DF436F1A-5ADF-5986-B562-72423F9FE122}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8217417220" lon="23.6866865032"/>
+		<Vertex lat="49.8217611710" lon="23.6866690986"/>
+		<Vertex lat="49.8217611710" lon="23.6866342894"/>
+		<Vertex lat="49.8217417220" lon="23.6866168848"/>
+		<Vertex lat="49.8217222730" lon="23.6866342894"/>
+		<Vertex lat="49.8217222730" lon="23.6866690986"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_16" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{39A92E5B-9004-5B2F-A859-4A0296CF7B3F}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8218380450" lon="23.6866588463"/>
+		<Vertex lat="49.8218574940" lon="23.6866414416"/>
+		<Vertex lat="49.8218574940" lon="23.6866066324"/>
+		<Vertex lat="49.8218380450" lon="23.6865892277"/>
+		<Vertex lat="49.8218185960" lon="23.6866066324"/>
+		<Vertex lat="49.8218185960" lon="23.6866414416"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_17" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F90B835F-73E3-5EB9-B359-7AE439852072}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8219300760" lon="23.6866073473"/>
+		<Vertex lat="49.8219495250" lon="23.6865899427"/>
+		<Vertex lat="49.8219495250" lon="23.6865551333"/>
+		<Vertex lat="49.8219300760" lon="23.6865377287"/>
+		<Vertex lat="49.8219106270" lon="23.6865551333"/>
+		<Vertex lat="49.8219106270" lon="23.6865899427"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_18" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0ED3F455-366E-5558-86F5-57B1A1F4037E}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8219419970" lon="23.6864929044"/>
+		<Vertex lat="49.8219614460" lon="23.6864754997"/>
+		<Vertex lat="49.8219614460" lon="23.6864406903"/>
+		<Vertex lat="49.8219419970" lon="23.6864232856"/>
+		<Vertex lat="49.8219225480" lon="23.6864406903"/>
+		<Vertex lat="49.8219225480" lon="23.6864754997"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 2_19" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5C86AABD-5571-540F-9507-C8279F7C57DD}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8219176780" lon="23.6862354083"/>
+		<Vertex lat="49.8219371270" lon="23.6862180037"/>
+		<Vertex lat="49.8219371270" lon="23.6861831943"/>
+		<Vertex lat="49.8219176780" lon="23.6861657897"/>
+		<Vertex lat="49.8218982290" lon="23.6861831943"/>
+		<Vertex lat="49.8218982290" lon="23.6862180037"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_19" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{910CA21F-D9F2-5E77-A614-AA3A3EC1253C}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+		<Vertex lat="49.8215252350" lon="23.6860880640"/>
+		<Vertex lat="49.8214699210" lon="23.6860108150"/>
+		<Vertex lat="49.8214117460" lon="23.6859497790"/>
+		<Vertex lat="49.8213869500" lon="23.6858944650"/>
+		<Vertex lat="49.8212281610" lon="23.6858362900"/>
+		<Vertex lat="49.8210531590" lon="23.6857838370"/>
+		<Vertex lat="49.8210507740" lon="23.6858057720"/>
+		<Vertex lat="49.8210507740" lon="23.6859411960"/>
+		<Vertex lat="49.8210626960" lon="23.6861023690"/>
+		<Vertex lat="49.8210765240" lon="23.6862654500"/>
+		<Vertex lat="49.8211261160" lon="23.6863789390"/>
+		<Vertex lat="49.8212033650" lon="23.6864800300"/>
+		<Vertex lat="49.8213292520" lon="23.6865382050"/>
+		<Vertex lat="49.8214570460" lon="23.6865811210"/>
+		<Vertex lat="49.8215466930" lon="23.6865534640"/>
+		<Vertex lat="49.8216821160" lon="23.6864399750"/>
+		<Vertex lat="49.8217007130" lon="23.6862597280"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_20" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7BB43A82-B917-5C6A-B2C6-F5C03B232432}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8205076490" lon="23.6855277703"/>
+		<Vertex lat="49.8205270980" lon="23.6855103662"/>
+		<Vertex lat="49.8205270980" lon="23.6854755578"/>
+		<Vertex lat="49.8205076490" lon="23.6854581537"/>
+		<Vertex lat="49.8204882000" lon="23.6854755578"/>
+		<Vertex lat="49.8204882000" lon="23.6855103662"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_21" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1B39C7F1-A723-5D3F-BCAC-46357CB6F234}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8205004960" lon="23.6855745013"/>
+		<Vertex lat="49.8205199450" lon="23.6855570972"/>
+		<Vertex lat="49.8205199450" lon="23.6855222888"/>
+		<Vertex lat="49.8205004960" lon="23.6855048847"/>
+		<Vertex lat="49.8204810470" lon="23.6855222888"/>
+		<Vertex lat="49.8204810470" lon="23.6855570972"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_22" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0241E896-E796-5004-820D-95D6AAD3581D}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8204833300" lon="23.6857185083"/>
+		<Vertex lat="49.8205027790" lon="23.6857011042"/>
+		<Vertex lat="49.8205027790" lon="23.6856662958"/>
+		<Vertex lat="49.8204833300" lon="23.6856488917"/>
+		<Vertex lat="49.8204638810" lon="23.6856662958"/>
+		<Vertex lat="49.8204638810" lon="23.6857011042"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_23" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{097B465C-936A-5E20-9EBD-445B25AB6AFF}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8206273370" lon="23.6859292734"/>
+		<Vertex lat="49.8206467860" lon="23.6859118692"/>
+		<Vertex lat="49.8206467860" lon="23.6858770608"/>
+		<Vertex lat="49.8206273370" lon="23.6858596566"/>
+		<Vertex lat="49.8206078880" lon="23.6858770608"/>
+		<Vertex lat="49.8206078880" lon="23.6859118692"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_24" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{37336A4E-989B-52D1-88AC-06DFABE2D476}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8206511790" lon="23.6860055684"/>
+		<Vertex lat="49.8206706280" lon="23.6859881642"/>
+		<Vertex lat="49.8206706280" lon="23.6859533558"/>
+		<Vertex lat="49.8206511790" lon="23.6859359516"/>
+		<Vertex lat="49.8206317300" lon="23.6859533558"/>
+		<Vertex lat="49.8206317300" lon="23.6859881642"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_25" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0ACFB655-67B6-500F-A418-3BB17BEA71B2}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8205801290" lon="23.6862144264"/>
+		<Vertex lat="49.8205995780" lon="23.6861970222"/>
+		<Vertex lat="49.8205995780" lon="23.6861622138"/>
+		<Vertex lat="49.8205801290" lon="23.6861448096"/>
+		<Vertex lat="49.8205606800" lon="23.6861622138"/>
+		<Vertex lat="49.8205606800" lon="23.6861970222"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_26" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DBB78812-3DE8-5C1A-9723-09B557B0F1C2}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8204652090" lon="23.6859655133"/>
+		<Vertex lat="49.8204846580" lon="23.6859481091"/>
+		<Vertex lat="49.8204846580" lon="23.6859133009"/>
+		<Vertex lat="49.8204652090" lon="23.6858958967"/>
+		<Vertex lat="49.8204457600" lon="23.6859133009"/>
+		<Vertex lat="49.8204457600" lon="23.6859481091"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_27" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2B35423F-C433-502C-9026-DAF45684A8DB}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8203912990" lon="23.6864414042"/>
+		<Vertex lat="49.8204107480" lon="23.6864240001"/>
+		<Vertex lat="49.8204107480" lon="23.6863891919"/>
+		<Vertex lat="49.8203912990" lon="23.6863717878"/>
+		<Vertex lat="49.8203718500" lon="23.6863891919"/>
+		<Vertex lat="49.8203718500" lon="23.6864240001"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_28" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7927A743-2BCC-51EB-8250-21A0ED1F3801}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8203011750" lon="23.6869134802"/>
+		<Vertex lat="49.8203206240" lon="23.6868960761"/>
+		<Vertex lat="49.8203206240" lon="23.6868612679"/>
+		<Vertex lat="49.8203011750" lon="23.6868438638"/>
+		<Vertex lat="49.8202817260" lon="23.6868612679"/>
+		<Vertex lat="49.8202817260" lon="23.6868960761"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_29" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4672BF3A-8E29-5161-A54A-91D707F301FE}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8202735180" lon="23.6871433192"/>
+		<Vertex lat="49.8202929670" lon="23.6871259151"/>
+		<Vertex lat="49.8202929670" lon="23.6870911069"/>
+		<Vertex lat="49.8202735180" lon="23.6870737028"/>
+		<Vertex lat="49.8202540690" lon="23.6870911069"/>
+		<Vertex lat="49.8202540690" lon="23.6871259151"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_30" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5A227FD8-6A9B-5251-8DFA-B92BEA7A4E1F}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8202863930" lon="23.6874713882"/>
+		<Vertex lat="49.8203058420" lon="23.6874539841"/>
+		<Vertex lat="49.8203058420" lon="23.6874191759"/>
+		<Vertex lat="49.8202863930" lon="23.6874017718"/>
+		<Vertex lat="49.8202669440" lon="23.6874191759"/>
+		<Vertex lat="49.8202669440" lon="23.6874539841"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_31" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0DFCBAD4-616B-52A6-9996-ECFA689A57FC}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8202658880" lon="23.6875419611"/>
+		<Vertex lat="49.8202853370" lon="23.6875245571"/>
+		<Vertex lat="49.8202853370" lon="23.6874897489"/>
+		<Vertex lat="49.8202658880" lon="23.6874723449"/>
+		<Vertex lat="49.8202464390" lon="23.6874897489"/>
+		<Vertex lat="49.8202464390" lon="23.6875245571"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_32" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DCE75402-30C9-55AF-BF01-83322C63282F}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8203183410" lon="23.6875448222"/>
+		<Vertex lat="49.8203377900" lon="23.6875274181"/>
+		<Vertex lat="49.8203377900" lon="23.6874926099"/>
+		<Vertex lat="49.8203183410" lon="23.6874752058"/>
+		<Vertex lat="49.8202988920" lon="23.6874926099"/>
+		<Vertex lat="49.8202988920" lon="23.6875274181"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_33" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6A39D92C-CED9-5C2C-8BEC-5D529182ACDF}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8204818990" lon="23.6874065373"/>
+		<Vertex lat="49.8205013480" lon="23.6873891332"/>
+		<Vertex lat="49.8205013480" lon="23.6873543248"/>
+		<Vertex lat="49.8204818990" lon="23.6873369207"/>
+		<Vertex lat="49.8204624500" lon="23.6873543248"/>
+		<Vertex lat="49.8204624500" lon="23.6873891332"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_34" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{EA653F3D-94E6-5365-9D47-6334ED0F9BC3}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8205777450" lon="23.6872386884"/>
+		<Vertex lat="49.8205971940" lon="23.6872212842"/>
+		<Vertex lat="49.8205971940" lon="23.6871864758"/>
+		<Vertex lat="49.8205777450" lon="23.6871690716"/>
+		<Vertex lat="49.8205582960" lon="23.6871864758"/>
+		<Vertex lat="49.8205582960" lon="23.6872212842"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_35" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{28080DE6-5B6F-5B26-99CB-C1F028473B0A}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8207522700" lon="23.6869201565"/>
+		<Vertex lat="49.8207717190" lon="23.6869027522"/>
+		<Vertex lat="49.8207717190" lon="23.6868679438"/>
+		<Vertex lat="49.8207522700" lon="23.6868505395"/>
+		<Vertex lat="49.8207328210" lon="23.6868679438"/>
+		<Vertex lat="49.8207328210" lon="23.6869027522"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_36" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{23221A96-95AF-5B4A-9F1A-35D8699877EB}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8208419170" lon="23.6866712436"/>
+		<Vertex lat="49.8208613660" lon="23.6866538393"/>
+		<Vertex lat="49.8208613660" lon="23.6866190307"/>
+		<Vertex lat="49.8208419170" lon="23.6866016264"/>
+		<Vertex lat="49.8208224680" lon="23.6866190307"/>
+		<Vertex lat="49.8208224680" lon="23.6866538393"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_37" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{61572516-6E34-542C-BA60-3E3182C06FBA}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8209649420" lon="23.6864480806"/>
+		<Vertex lat="49.8209843910" lon="23.6864306763"/>
+		<Vertex lat="49.8209843910" lon="23.6863958677"/>
+		<Vertex lat="49.8209649420" lon="23.6863784634"/>
+		<Vertex lat="49.8209454930" lon="23.6863958677"/>
+		<Vertex lat="49.8209454930" lon="23.6864306763"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_38" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{838341D2-479C-587B-AFAD-6DCE3C1A0818}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8209983220" lon="23.6862449447"/>
+		<Vertex lat="49.8210177710" lon="23.6862275403"/>
+		<Vertex lat="49.8210177710" lon="23.6861927317"/>
+		<Vertex lat="49.8209983220" lon="23.6861753273"/>
+		<Vertex lat="49.8209788730" lon="23.6861927317"/>
+		<Vertex lat="49.8209788730" lon="23.6862275403"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_39" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6435FAF3-63FC-5C2E-B473-DE90B46F0ADF}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8209735260" lon="23.6859817267"/>
+		<Vertex lat="49.8209929750" lon="23.6859643223"/>
+		<Vertex lat="49.8209929750" lon="23.6859295137"/>
+		<Vertex lat="49.8209735260" lon="23.6859121093"/>
+		<Vertex lat="49.8209540770" lon="23.6859295137"/>
+		<Vertex lat="49.8209540770" lon="23.6859643223"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 3_40" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4857FE96-AD70-5119-A5EE-8E9EFC394EDB}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Conifer_Cold_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8208967540" lon="23.6857423506"/>
+		<Vertex lat="49.8209162030" lon="23.6857249463"/>
+		<Vertex lat="49.8209162030" lon="23.6856901377"/>
+		<Vertex lat="49.8208967540" lon="23.6856727334"/>
+		<Vertex lat="49.8208773050" lon="23.6856901377"/>
+		<Vertex lat="49.8208773050" lon="23.6857249463"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 4_40" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3FDC5F32-646F-5B8B-85F1-34696EF51D5B}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Mixed_Cold"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="255"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+		<Vertex lat="49.8222033070" lon="23.6843409060"/>
+		<Vertex lat="49.8199578470" lon="23.6837496190"/>
+		<Vertex lat="49.8193403330" lon="23.6834797250"/>
+		<Vertex lat="49.8182116430" lon="23.6897015910"/>
+		<Vertex lat="49.8214241440" lon="23.6921849970"/>
+		<Vertex lat="49.8216449230" lon="23.6922736900"/>
+		<Vertex lat="49.8216449230" lon="23.6917186430"/>
+		<Vertex lat="49.8216573210" lon="23.6904035060"/>
+		<Vertex lat="49.8212376970" lon="23.6899371520"/>
+		<Vertex lat="49.8207255660" lon="23.6896310180"/>
+		<Vertex lat="49.8205748840" lon="23.6891103040"/>
+		<Vertex lat="49.8205391200" lon="23.6888041700"/>
+		<Vertex lat="49.8204704550" lon="23.6885342760"/>
+		<Vertex lat="49.8202716110" lon="23.6885523960"/>
+		<Vertex lat="49.8201795800" lon="23.6875443470"/>
+		<Vertex lat="49.8202134360" lon="23.6866087780"/>
+		<Vertex lat="49.8197370680" lon="23.6864647710"/>
+		<Vertex lat="49.8192940790" lon="23.6863207640"/>
+		<Vertex lat="49.8193880180" lon="23.6861243040"/>
+		<Vertex lat="49.8200508320" lon="23.6860880640"/>
+		<Vertex lat="49.8204003590" lon="23.6856560430"/>
+		<Vertex lat="49.8215524150" lon="23.6858000500"/>
+		<Vertex lat="49.8225885980" lon="23.6863760780"/>
+		<Vertex lat="49.8227974560" lon="23.6845583470"/>
+		<Vertex lat="49.8228899630" lon="23.6827406160"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 5_40" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3D609FED-5E11-542E-82AE-98C3D8215AE2}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="70"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+		<Vertex lat="49.8227674140" lon="23.6847786490"/>
+		<Vertex lat="49.8225890750" lon="23.6863665410"/>
+		<Vertex lat="49.8224655720" lon="23.6862997830"/>
+		<Vertex lat="49.8224140730" lon="23.6862711720"/>
+		<Vertex lat="49.8223773560" lon="23.6864771690"/>
+		<Vertex lat="49.8223935680" lon="23.6866640920"/>
+		<Vertex lat="49.8224760620" lon="23.6867098690"/>
+		<Vertex lat="49.8226601240" lon="23.6865296220"/>
+		<Vertex lat="49.8227092390" lon="23.6863446060"/>
+		<Vertex lat="49.8227578770" lon="23.6856960980"/>
+		<Vertex lat="49.8228255890" lon="23.6850571260"/>
+		<Vertex lat="49.8227817200" lon="23.6847757880"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 5_41" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{23081A89-47CA-50E6-ABAF-AFF61EF120E8}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8205806060" lon="23.6885624084"/>
+		<Vertex lat="49.8206000550" lon="23.6885450042"/>
+		<Vertex lat="49.8206000550" lon="23.6885101958"/>
+		<Vertex lat="49.8205806060" lon="23.6884927916"/>
+		<Vertex lat="49.8205611570" lon="23.6885101958"/>
+		<Vertex lat="49.8205611570" lon="23.6885450042"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 5_42" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{85AE6B2A-DF76-5526-ABAE-F8C73EEAC829}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8206731140" lon="23.6884889744"/>
+		<Vertex lat="49.8206925630" lon="23.6884715702"/>
+		<Vertex lat="49.8206925630" lon="23.6884367618"/>
+		<Vertex lat="49.8206731140" lon="23.6884193576"/>
+		<Vertex lat="49.8206536650" lon="23.6884367618"/>
+		<Vertex lat="49.8206536650" lon="23.6884715702"/>
+	</Polygon>
+	<Polygon displayName="ukgc forest 5_43" altitude="293.980">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{91A0A5AB-7C90-56B4-8CBB-B3B35D201CEF}"/>
+		<Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Deciduous_2024"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="170"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="62"/>
+		<Vertex lat="49.8207498860" lon="23.6883134955"/>
+		<Vertex lat="49.8207693350" lon="23.6882960912"/>
+		<Vertex lat="49.8207693350" lon="23.6882612828"/>
+		<Vertex lat="49.8207498860" lon="23.6882438785"/>
+		<Vertex lat="49.8207304370" lon="23.6882612828"/>
+		<Vertex lat="49.8207304370" lon="23.6882960912"/>
+	</Polygon>
+	<SceneryObject lat="49.8217917910" lon="23.6864166090" alt="0.000" pitch="0.0" bank="0.0" heading="22.8190" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{94d308bc-bbfc-5dc0-a93b-ba5f96c8f612}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8217550740" lon="23.6863469900" alt="0.000" pitch="0.0" bank="0.0" heading="290.4555" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{94d308bc-bbfc-5dc0-a93b-ba5f96c8f612}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8218566410" lon="23.6865501260" alt="0.000" pitch="0.0" bank="0.0" heading="292.8725" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{94d308bc-bbfc-5dc0-a93b-ba5f96c8f612}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8220006490" lon="23.6864929050" alt="0.000" pitch="0.0" bank="0.0" heading="210.1936" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{94d308bc-bbfc-5dc0-a93b-ba5f96c8f612}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8204056040" lon="23.6874461170" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{6c74d2cf-d50a-52d2-b668-f18a5ecbb8b9}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8204189560" lon="23.6873812660" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{6731321b-24aa-5a60-8e8a-c22ae2c60ed9}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8203932060" lon="23.6875076300" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{6e87bf04-0d7a-50ef-83fd-914e24602fcf}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8203855760" lon="23.6875677120" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{ac4a11cd-7db2-583e-8f28-6e73ffab0fd8}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8203049900" lon="23.6876263640" alt="0.000" pitch="0.0" bank="0.0" heading="29.9986" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{edcbf4c6-1a69-5aaf-bf42-0ae22ca8e308}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8205381670" lon="23.6860666060" alt="0.000" pitch="0.0" bank="0.0" heading="24.9943" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{6c74d2cf-d50a-52d2-b668-f18a5ecbb8b9}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8208905550" lon="23.6892981800" alt="0.000" pitch="0.0" bank="0.0" heading="304.6171" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{6731321b-24aa-5a60-8e8a-c22ae2c60ed9}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8237320710" lon="23.6874184600" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><Windsock poleHeight="6.0M" sockLength="3.0M" lighted="TRUE" containerTitle="Windsock"/></SceneryObject>
+	<SceneryObject lat="49.8229691200" lon="23.7039492260" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{58609630-508b-50b6-97da-c319cddd8574}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8222323950" lon="23.6995260170" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{58609630-508b-50b6-97da-c319cddd8574}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8225480660" lon="23.6872987720" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{943af808-1d49-54f9-a715-e7d1f37201ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8223425460" lon="23.6871733620" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{943af808-1d49-54f9-a715-e7d1f37201ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8222276260" lon="23.6870970660" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{943af808-1d49-54f9-a715-e7d1f37201ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8220421340" lon="23.6869721330" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{943af808-1d49-54f9-a715-e7d1f37201ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8219396120" lon="23.6869497220" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{943af808-1d49-54f9-a715-e7d1f37201ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8215743500" lon="23.6867790110" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{943af808-1d49-54f9-a715-e7d1f37201ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8216663810" lon="23.6868262190" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{943af808-1d49-54f9-a715-e7d1f37201ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8218251700" lon="23.6868939310" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{943af808-1d49-54f9-a715-e7d1f37201ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8211470970" lon="23.6878385600" alt="0.000" pitch="0.0" bank="0.0" heading="34.9920" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{1f2a6e7e-1872-5800-82a6-dcdf58d43338}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8212071790" lon="23.6883134970" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{68c49e69-23a6-5cfb-923c-f9839cb833ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8212648780" lon="23.6881814110" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{68c49e69-23a6-5cfb-923c-f9839cb833ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8213354510" lon="23.6880135610" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{68c49e69-23a6-5cfb-923c-f9839cb833ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8214885180" lon="23.6876630810" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{68c49e69-23a6-5cfb-923c-f9839cb833ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8213964870" lon="23.6878361750" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{68c49e69-23a6-5cfb-923c-f9839cb833ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8214055470" lon="23.6885466740" alt="0.000" pitch="0.0" bank="0.0" heading="26.9938" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{68c49e69-23a6-5cfb-923c-f9839cb833ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8215214200" lon="23.6882701040" alt="0.000" pitch="0.0" bank="0.0" heading="26.9938" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{68c49e69-23a6-5cfb-923c-f9839cb833ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8217436290" lon="23.6877317460" alt="0.000" pitch="0.0" bank="0.0" heading="26.9938" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{68c49e69-23a6-5cfb-923c-f9839cb833ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8216148810" lon="23.6880436030" alt="0.000" pitch="0.0" bank="0.0" heading="19.9899" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{68c49e69-23a6-5cfb-923c-f9839cb833ce}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8218075270" lon="23.6859564550" alt="0.000" pitch="0.0" bank="0.0" heading="97.7304" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{2deb29dc-f0ff-5c12-8095-ac4c2f20356c}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8210903520" lon="23.6884913600" alt="0.000" pitch="0.0" bank="0.0" heading="32.9924" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{276104af-7b84-5bd6-88ad-eda60d6a6759}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8211704620" lon="23.6883134970" alt="0.000" pitch="0.0" bank="0.0" heading="14.9966" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{952eff8e-f82f-517b-aa12-b85cdece0cfc}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8211637870" lon="23.6883287560" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{952eff8e-f82f-517b-aa12-b85cdece0cfc}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8210932140" lon="23.6884656100" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{a2f685a2-5b39-5e1a-a29e-432c09388576}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8209058140" lon="23.6887550550" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{a2f685a2-5b39-5e1a-a29e-432c09388576}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8208233200" lon="23.6889653430" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{a2f685a2-5b39-5e1a-a29e-432c09388576}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8208319030" lon="23.6894355120" alt="0.000" pitch="0.0" bank="0.0" heading="35.9918" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{16a6a123-91f8-5e39-8d78-b0f29aac9dd6}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8210970280" lon="23.6884489200" alt="0.000" pitch="0.0" bank="0.0" heading="30.6468" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{16a6a123-91f8-5e39-8d78-b0f29aac9dd6}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8208762490" lon="23.6893463420" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{12df00b6-da4f-5c1d-b4d4-9be03d52e31d}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8208090140" lon="23.6859664680" alt="0.000" pitch="0.0" bank="0.0" heading="219.9936" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{8675afcf-4cc9-5d9a-bfc6-dae6498188b0}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8208690970" lon="23.6894016560" alt="0.000" pitch="0.0" bank="0.0" heading="34.9920" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{f181419e-2911-5740-a02e-64350b51edc8}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8218418590" lon="23.6864585720" alt="0.000" pitch="0.0" bank="0.0" heading="299.9918" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{1923ad10-c879-5792-a06b-a55f7bc0ec33}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8213144690" lon="23.6871652550" alt="0.000" pitch="0.0" bank="0.0" heading="31.9982" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{2d83a156-3e8f-5c85-b79d-237674bc8287}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8280451290" lon="23.6813425080" alt="0.000" pitch="0.0" bank="0.0" heading="289.6590" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{16950efd-8fc5-5d54-97de-f10a25a68386}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8277904940" lon="23.6812018390" alt="0.000" pitch="0.0" bank="0.0" heading="289.6590" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{16950efd-8fc5-5d54-97de-f10a25a68386}" scale="1.000000"/></SceneryObject>
@@ -319,6 +1048,8 @@
 	<SceneryObject lat="49.8212453270" lon="23.6877832460" alt="0.000" pitch="0.0" bank="0.0" heading="121.6370" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{e0778967-d186-5d72-8532-30b0cdac0482}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8213015950" lon="23.6874222740" alt="0.000" pitch="0.0" bank="0.0" heading="31.6027" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{95b5cec0-d07f-59dc-9a96-3ed845bbe901}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8195234420" lon="23.6862811860" alt="0.000" pitch="0.0" bank="0.0" heading="20.3580" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{6dccc8da-814b-5513-a877-78e28804ed82}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8205415050" lon="23.6868672270" alt="0.000" pitch="0.0" bank="0.0" heading="31.9982" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{671da8e8-a8d0-5d93-8fc1-92cb96dbb7cb}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8210092890" lon="23.6862287330" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{671da8e8-a8d0-5d93-8fc1-92cb96dbb7cb}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8205472270" lon="23.6868219270" alt="0.000" pitch="0.0" bank="0.0" heading="32.0641" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{c1472dc1-1b09-5814-8763-f9def3975c0f}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8218466280" lon="23.6886720840" alt="0.000" pitch="0.0" bank="0.0" heading="125.2515" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{465031ca-6f43-5b10-a43c-6c4ae85a6a8a}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8218080030" lon="23.6887612540" alt="0.000" pitch="0.0" bank="0.0" heading="124.5429" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{bfaa2b45-683a-5f69-9fea-0e6b4b7e891e}" scale="1.000000"/></SceneryObject>
@@ -410,6 +1141,7 @@
 	<ProjectedMesh priority="20"><SceneryObject lat="49.8215214200" lon="23.6881079770" alt="0.000" pitch="0.0" bank="0.0" heading="211.9240" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{c1945adc-e650-54b0-b1a8-649789b13524}" scale="1.000000"/></SceneryObject></ProjectedMesh>
 	<ProjectedMesh priority="20"><SceneryObject lat="49.8214198520" lon="23.6883878840" alt="0.000" pitch="0.0" bank="0.0" heading="213.0336" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{9036924a-62b4-5a8b-9a6b-bf4ca71faba7}" scale="1.000000"/></SceneryObject></ProjectedMesh>
 	<ProjectedMesh priority="20"><SceneryObject lat="49.8213097010" lon="23.6886544400" alt="0.000" pitch="0.0" bank="0.0" heading="210.6990" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{46f2b8c9-87fb-5fb3-a606-005f51a78129}" scale="1.000000"/></SceneryObject></ProjectedMesh>
+	<SceneryObject lat="49.8216659537" lon="23.6878664263" alt="0.000" pitch="0.0" bank="0.0" heading="210.6331" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{d9e97c85-e2d9-5768-99fb-046b3c24e960}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8225738160" lon="23.6871886210" alt="0.000" pitch="0.0" bank="0.0" heading="31.9982" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{933a3de5-0ee6-5733-8d34-cd01448162ed}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8216000990" lon="23.6874432560" alt="0.000" pitch="0.0" bank="0.0" heading="211.9899" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{76f82cbd-cebc-5e4a-9cf6-25b84a87f22b}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8215629050" lon="23.6875162130" alt="0.000" pitch="0.0" bank="0.0" heading="211.9899" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{76f82cbd-cebc-5e4a-9cf6-25b84a87f22b}" scale="1.000000"/></SceneryObject>
@@ -488,6 +1220,19 @@
 	<SceneryObject lat="49.8234812500" lon="23.6906166550" alt="0.000" pitch="0.0" bank="0.0" heading="289.6645" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{0d7647b4-b4bb-5dbd-a676-0b315d6dc10e}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8232509350" lon="23.6913900970" alt="0.000" pitch="0.0" bank="0.0" heading="289.6645" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{0d7647b4-b4bb-5dbd-a676-0b315d6dc10e}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8229781800" lon="23.6928010800" alt="0.000" pitch="0.0" bank="0.0" heading="289.6645" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{0d7647b4-b4bb-5dbd-a676-0b315d6dc10e}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8213068400" lon="23.6888041700" alt="0.000" pitch="0.0" bank="0.0" heading="253.4035" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{a2f685a2-5b39-5e1a-a29e-432c09388576}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8213125620" lon="23.6887998780" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{a2f685a2-5b39-5e1a-a29e-432c09388576}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8217345690" lon="23.6877431910" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{a2f685a2-5b39-5e1a-a29e-432c09388576}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8215404940" lon="23.6883263710" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{a2f685a2-5b39-5e1a-a29e-432c09388576}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8212176099" lon="23.6882493440" alt="0.000" pitch="0.0" bank="0.0" heading="34.9920" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{326763cf-89f2-5a05-9a8b-7f8c20bae001}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8212867519" lon="23.6880872170" alt="0.000" pitch="0.0" bank="0.0" heading="34.9920" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{8cbf06be-c34d-5421-91a6-1f27af4dab9f}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8213608586" lon="23.6879197266" alt="0.000" pitch="0.0" bank="0.0" heading="31.6027" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{1b6284a7-738d-5382-97aa-e52de7a7afdf}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8214187094" lon="23.6877672337" alt="0.000" pitch="0.0" bank="0.0" heading="32.3113" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{98fd78d2-b327-5e8c-ac03-4f67a29975d1}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8210968462" lon="23.6887184667" alt="0.000" pitch="0.0" bank="0.0" heading="122.9169" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{fdd13133-6b60-5889-9cfc-94168f0440a9}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8214246200" lon="23.6884913600" alt="0.000" pitch="0.0" bank="0.0" heading="75.4992" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{b37bf3ea-b3c0-5d1c-a44a-8e18d44c2729}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8214322500" lon="23.6884823000" alt="0.000" pitch="0.0" bank="0.0" heading="82.5855" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{b37bf3ea-b3c0-5d1c-a44a-8e18d44c2729}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8216415850" lon="23.6879854280" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{b37bf3ea-b3c0-5d1c-a44a-8e18d44c2729}" scale="1.000000"/></SceneryObject>
+	<SceneryObject lat="49.8217064350" lon="23.6877975510" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{943af808-1d49-54f9-a715-e7d1f37201ce}" scale="1.000000"/></SceneryObject>
 	<ProjectedMesh priority="10"><SceneryObject lat="49.8214901216" lon="23.6880096818" alt="0.000" pitch="0.0" bank="0.0" heading="0.0000" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{a3763296-937f-5e8e-b713-6acfa155a9f1}" scale="1.000000"/></SceneryObject></ProjectedMesh>
 	<SceneryObject lat="49.8194895860" lon="23.6864657240" alt="0.000" pitch="0.0" bank="0.0" heading="108.1787" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{52697ef3-8868-553f-8b14-13b74829eca2}" scale="1.000000"/></SceneryObject>
 	<SceneryObject lat="49.8194822499" lon="23.6865003503" alt="0.000" pitch="0.0" bank="0.0" heading="108.1787" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{52697ef3-8868-553f-8b14-13b74829eca2}" scale="1.000000"/></SceneryObject>

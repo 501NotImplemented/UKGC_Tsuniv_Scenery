@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{ac4a11cd-7db2-583e-8f28-6e73ffab0fd8}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukgc_ua_airfields_vehicles_cars_volga_grey_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

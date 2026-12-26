@@ -31,7 +31,17 @@ The package replaces the stock airfield and closes its duplicate `UKHK`, so look
 
 ## Differences in the MSFS version
 
-The MSFS version is generated from the X-Plane one. Objects from the standard X-Plane library (some parked aircraft, cars, barrels, cones, benches), OpenSceneryX flags, forests and object lights are not carried over. There is no taxi network, so AI and ATC have no taxi routes.
+The MSFS version is generated from the X-Plane one, so the layout is the same. Some parts cannot be copied as they are:
+
+| In X-Plane | In MSFS |
+|---|---|
+| Parked aircraft, cars, benches, barrels, cones and other objects of the standard X-Plane library | Similar objects from UA_Airfields_Library, or simple models made for this package, in the same places |
+| OpenSceneryX flags | A flag model made for this package; it does not move in the wind |
+| Forests, bushes and single trees | MSFS vegetation of a similar kind; the exact trees differ |
+| Lights of the objects | MSFS lights at the same points, on at night |
+| No taxi network | Taxi routes for AI and ATC between both runways and the four stands |
+
+Not carried over: worn tracks in the grass, soil paths and the road line.
 
 ## Repository
 
