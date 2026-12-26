@@ -22,6 +22,18 @@ Do not use this scenery for real-world navigation.
 
 Taken in X-Plane 12. The satellite ground imagery and the surrounding forests come from other add-ons and are not part of this scenery; the Cessna 172 N172SP is the aircraft flown, not a part of the scenery either.
 
+**Microsoft Flight Simulator 2024**
+
+![Apron with parked aircraft and the striped hangar in MSFS 2024](docs/msfs_apron.jpg)
+
+| | |
+|---|---|
+| ![Apron and hangars from the air](docs/msfs_overview.jpg) | ![Two An-2 aircraft on the grass by the apron](docs/msfs_an2.jpg) |
+| ![Tower building, mast and barracks among the trees](docs/msfs_tower.jpg) | ![Cottages and parked cars](docs/msfs_cars.jpg) |
+| ![Metal hangar with its lamp on at night](docs/msfs_night.jpg) | |
+
+Some aircraft in the MSFS pictures are parked there by the simulator and are not part of the package.
+
 ## Install
 
 Download the file for your simulator from the [latest release](https://github.com/501NotImplemented/UKGC_Tsuniv_Scenery/releases/latest).
